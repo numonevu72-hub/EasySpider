@@ -1,0 +1,14 @@
+reliable_domains:
+  - court.gov.cn
+  - chinacourt.gov.cn
+  - wenshu.court.gov.cn
+  - gov.cn
+  - cnipa.gov.cn
+  - sse.com.cn
+  - szse.cn
+  - bjse.cn
+  - pkulaw.com
+  - law-lib.com
+request:
+  timeout_seconds: 25
+  user_agent: trademark-case-finder/0.1 (+public pages and PDFs only)

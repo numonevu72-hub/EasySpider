@@ -1,0 +1,5 @@
+# 每行一个公开网页或公开 PDF URL。
+# 不要填写需要登录、验证码或付费墙的地址。
+# 示例：
+# https://example.com/case.html
+# https://example.com/report.pdf
